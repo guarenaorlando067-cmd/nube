@@ -13,6 +13,7 @@ jobs:
         with:
           channel: stable
       - run: flutter create nube
+              - run: 7z x main.7z
       - run: cp main.dart nube/lib/main.dart
       - run: flutter build apk --release
         working-directory: nube
