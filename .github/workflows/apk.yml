@@ -11,7 +11,7 @@ const grey = Color(0xFF75757D);
 const red = Color(0xFFE5383B);
 
 void main() => runApp(const CupertinoApp(
-      title: 'WhatsApp IOS',
+title: 'WhatsApp IOS',
       debugShowCheckedModeBanner: false,
       theme: CupertinoThemeData(
         brightness: Brightness.light,
